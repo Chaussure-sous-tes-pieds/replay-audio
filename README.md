@@ -73,4 +73,4 @@ Restart the buffer after a change: `systemctl --user restart replay-audio`.
 - Whisper doesn't tell speakers apart, and struggles when several people talk at once.
 - `transcribe` also works from a terminal, on any audio or video file: `transcribe *.mp3`.
 
-MIT license. Built with [Claude Code](https://claude.com/claude-code).
+License: [No Big AI License (NBAI-1.0)](LICENSE). Built with [Claude Code](https://claude.com/claude-code).
